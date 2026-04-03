@@ -1,0 +1,31 @@
+Lance Vasa
+Computer Science Student | Software Engineering Intern Candidate
+
+Education
+- University of Nebraska-Lincoln
+- Bachelor of Science in Computer Science
+
+Academic Highlights
+- GPA: 3.89
+- Major GPA: 4.0
+
+Experience
+- Business Analyst Intern, Sandhills Global, Lincoln, NE (May 2025 - Present)
+- Ranch Hand, Vasa Ranch, Arthur, NE (May 2019 - August 2024)
+
+Technical Skills
+- Languages: Java, Python, C, C#, SQL
+- Tools: Git, Unix/Linux
+- Database: MySQL
+- Concepts: Data Structures, Algorithms, Object-Oriented Programming, Systems Programming
+
+Project
+- Sales Management System
+  Java | MySQL
+  Developed a backend sales management system designed to process transactions, calculate costs, and generate reports for products and services.
+
+Contact
+- Email: lancevasa2@gmail.com
+- LinkedIn: https://www.linkedin.com/in/lance-vasa
+- GitHub: https://github.com/lance-vasa
+- Location: Lincoln, Nebraska
